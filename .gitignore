@@ -1,0 +1,3 @@
+#ignore env files
+src/env_Files/
+src/Python/stockml-usertable-firebase-Key.json
